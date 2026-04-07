@@ -1,6 +1,6 @@
 # SDN
 
-GitHub Repository: [prashanth-1411/SDN](https://github.com/prashanth-1411/SDN)
+GitHub Repository: [Prashanth-1411/SDN](https://github.com/Prashanth-1411/SDN)
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
